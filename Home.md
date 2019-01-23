@@ -5,7 +5,7 @@ TL;DR: If you run into mystical gradle build errors, updating Android Studio alo
 Some rants about Android Studio:
 
 From update to update, Android Studio usually slips in some bugs regarding JDK version, the setting of environment variables, etc etc. And most of the times plug-ins are not backward compatible. When you try to gradle build right off the bat, all sorts of mystical errors could pop up. Below is a wonderful example: 
-`
+```
 Catherines-MBP:EmotionRecogSpeechGUI catherinehuang$ gradle tasks
 
 FAILURE: Build failed with an exception.
@@ -34,6 +34,6 @@ A problem occurred evaluating project ':app'.
     Stackmap Table:
       full_frame(@70,{Object[#2],Object[#83],Object[#371],Object[#371],Object[#184],Object[#400],Top,Top,Top,Top,Top,Uninitialized[#0],Uninitialized[#0],Object[#184]},{})
       same_frame(@122)
-`
+```
 
 Don't even try to understand the mechanism of this error. But how do we solve it? UPDATE THE BLEEPING ANDROID STUDIO TO THE NEWEST VERSION AND 99.9% OF TIMES THESE KINDS OF ERROR WILL DISAPPEAR. 10 minutes of effort saves the world. 
